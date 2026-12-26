@@ -11,9 +11,9 @@ export default function Projects() {
       />
       <div className="project-list">
         {projects.map((project) => (
-          <article className={`project-card ${project.featured ? 'featured' : ''}`} key={project.n}>
+          <article className={`project-card ${project.featured ? 'featured' : ''}`} key={project.number}>
             <div className="project-top">
-              <span className="project-num">{project.n} / 06</span>
+              <span className="project-num">{project.number} / 06</span>
               <span className="project-type">{project.type}</span>
             </div>
             <div className="project-main">
@@ -22,8 +22,8 @@ export default function Projects() {
                 <div className="project-period">{project.period}</div>
               </div>
               <div className="project-content">
-                <p>{project.desc}</p>
-                <ul>{project.points.map((point) => <li key={point}>{point}</li>)}</ul>
+                <p>{project.description}</p>
+                <ul>{project.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}</ul>
                 <div className="project-stack">{project.stack}</div>
               </div>
             </div>

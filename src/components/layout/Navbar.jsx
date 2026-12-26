@@ -12,10 +12,19 @@ export default function Navbar() {
           <span className="brand-mark">K<span>.</span></span>
           <span>KEVAL TAKODARA</span>
         </a>
-        <button className="menu-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">
+        <button 
+          className="menu-toggle" 
+          onClick={() => setMenuOpen((previous) => !previous)} 
+          aria-label="Toggle navigation"
+          aria-expanded={menuOpen}
+          aria-controls="primary-navigation"
+        >
           <Menu size={20} />
         </button>
-        <div className={`nav-links ${menuOpen ? 'open' : ''}`}>
+        <div
+          id="primary-navigation"
+          className={`nav-links ${menuOpen ? 'open' : ''}`}
+        >
           <a href="#about" onClick={close}>About</a>
           <a href="#expertise" onClick={close}>Expertise</a>
           <a href="#work" onClick={close}>Work</a>
