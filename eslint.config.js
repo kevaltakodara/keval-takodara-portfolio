@@ -37,6 +37,8 @@ export default [
       ...reactHooks.configs.recommended.rules,
       ...jsxA11y.configs.recommended.rules,
 
+      "react/react-in-jsx-scope": "off",
+
       "no-unused-vars": [
         "warn",
         {
