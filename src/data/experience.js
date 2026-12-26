@@ -1,0 +1,6 @@
+export const experience = [
+  { role: 'Software Engineer (Full Stack)', company: 'Azova Development Pvt. Ltd. · Azova Health', date: 'Jul 2024 — Present', place: 'Ahmedabad', details: 'Building and extending healthcare workflows across scheduling, Google Calendar sync, memberships, payments, tax, accounting and clinical experiences.' },
+  { role: 'Sr. Software Engineer', company: 'ManekTech', date: 'Jan 2023 — Jun 2024', place: 'Ahmedabad', details: 'Developed custom APIs and third-party integrations, optimized database queries and caching for a reported 30% performance improvement, and mentored junior developers through reviews and guidance.' },
+  { role: 'Laravel Developer', company: 'Kaushalam Digital Pvt. Ltd.', date: 'Apr 2019 — Dec 2022', place: 'Ahmedabad', details: 'Led delivery across hospital and school management, eCommerce, lead management and internal tools. Integrated Stripe, migrated legacy Core PHP applications to Laravel, built React features and mentored developers.' },
+  { role: 'Laravel Developer Intern', company: 'Kaushalam Digital Pvt. Ltd.', date: 'Jan 2019 — Mar 2019', place: 'Ahmedabad', details: 'Completed intensive PHP and Laravel training through a campus placement program and contributed to an eCommerce project.' },
+];
